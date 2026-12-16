@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b1014;
+    color: #eef2f5;
+    font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #0b1014;
+    color: #eef2f5;
+  }
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
